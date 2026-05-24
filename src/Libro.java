@@ -1,9 +1,9 @@
 public class Libro {
-    String id;
+    int isbn;
     String titulo;
     boolean prestado;
-    public Libro (String id, String titulo, boolean prestado) {
-        this.id = id;
+    public Libro (int isbn, String titulo) {
+        this.isbn = isbn;
         this.titulo = titulo;
         this.prestado = false;
     }
